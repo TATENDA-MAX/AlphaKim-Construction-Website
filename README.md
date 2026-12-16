@@ -29,14 +29,14 @@ Built with a responsive, high-performance tech stack utilizing **Vite**, **Tailw
 
 ```text
 ├── public/                 # Static assets (images, logos, icons)
-│   ├── AlphaKim Construction Logo.jpg
 │   ├── logo.jpg
-│   ├── hero.png
-│   ├── steel_fabrication.png
-│   ├── gold_processing_plant.png
-│   ├── road_construction.png
-│   ├── security_fencing.png
-│   └── paving_solutions.png
+│   ├── hero.jpg
+│   ├── steel_fabrication.jpg
+│   ├── gold_processing_plant.jpg
+│   ├── road_construction.jpg
+│   ├── security_fencing.jpg
+│   ├── paving_solutions.jpg
+│   └── mining_services.jpg
 ├── src/
 │   ├── main.js             # Main JavaScript logic & interactive calculations
 │   └── style.css           # Tailwind custom styles and font configurations
